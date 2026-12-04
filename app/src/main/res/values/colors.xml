@@ -1,0 +1,10 @@
+<resources>
+    <color name="ab_background">#000000</color>
+    <color name="ab_surface">#121214</color>
+    <color name="ab_surface_variant">#1A1A1D</color>
+    <color name="ab_primary">#D71921</color>
+    <color name="ab_primary_bright">#FF2A32</color>
+    <color name="ab_on_surface">#FFFFFF</color>
+    <color name="ab_on_surface_muted">#A1A1AA</color>
+    <color name="ab_grid_line">#222226</color>
+</resources>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Touch pad — rounded rectangle base in matte charcoal -->
+    <path android:pathData="M30,60 L78,60 A7,7 0 0 1 85,67 L85,77 A7,7 0 0 1 78,84 L30,84 A7,7 0 0 1 23,77 L23,67 A7,7 0 0 1 30,60 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="54" android:startY="60"
+                android:endX="54" android:endY="84"
+                android:startColor="#242428"
+                android:endColor="#121214" />
+        </aapt:attr>
+    </path>
+    <!-- Pad hairline border -->
+    <path
+        android:pathData="M30,60 L78,60 A7,7 0 0 1 85,67 L85,77 A7,7 0 0 1 78,84 L30,84 A7,7 0 0 1 23,77 L23,67 A7,7 0 0 1 30,60 Z"
+        android:strokeColor="#3A3A40"
+        android:strokeWidth="1.2"
+        android:fillColor="#00000000" />
+
+    <!-- Touch dot — Nothing Red on the pad surface -->
+    <path
+        android:pathData="M54,72 m -3,0 a 3,3 0 1,0 6,0 a 3,3 0 1,0 -6,0"
+        android:fillColor="#FF2A32" />
+    <!-- Subtle ripple around touch dot -->
+    <path
+        android:pathData="M54,72 m -6,0 a 6,6 0 1,0 12,0 a 6,6 0 1,0 -12,0"
+        android:strokeColor="#D71921"
+        android:strokeWidth="0.8"
+        android:strokeAlpha="0.65"
+        android:fillColor="#00000000" />
+
+    <!-- Outer Nothing Red halo -->
+    <path android:pathData="M54,40 m -23,0 a 23,16 0 1,0 46,0 a 23,16 0 1,0 -46,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="54" android:centerY="40"
+                android:gradientRadius="23"
+                android:startColor="#3CD71921"
+                android:endColor="#00D71921" />
+        </aapt:attr>
+    </path>
+    <!-- Portal interior — Nothing Red to pure black gradient -->
+    <path android:pathData="M54,40 m -18,0 a 18,12 0 1,0 36,0 a 18,12 0 1,0 -36,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="54" android:centerY="40"
+                android:gradientRadius="18"
+                android:startColor="#D71921"
+                android:endColor="#000000" />
+        </aapt:attr>
+    </path>
+    <!-- Portal ring — crisp white outer rim -->
+    <path
+        android:pathData="M54,40 m -18,0 a 18,12 0 1,0 36,0 a 18,12 0 1,0 -36,0"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.0"
+        android:fillColor="#00000000" />
+    <!-- Inner secondary ring for depth -->
+    <path
+        android:pathData="M54,40 m -13,0 a 13,8.5 0 1,0 26,0 a 13,8.5 0 1,0 -26,0"
+        android:strokeColor="#FF2A32"
+        android:strokeWidth="0.9"
+        android:strokeAlpha="0.85"
+        android:fillColor="#00000000" />
+
+    <!-- Connection beam — bright Nothing Red line from touch dot up into the portal -->
+    <path
+        android:pathData="M54,69 L54,49"
+        android:strokeColor="#FF2A32"
+        android:strokeWidth="1.4"
+        android:strokeLineCap="round"
+        android:strokeAlpha="0.85"
+        android:fillColor="#00000000" />
+
+</vector>
